@@ -1,0 +1,4 @@
+# install pillow library
+
+pip install pillow
+sudo pacman -S python-pillow
